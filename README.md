@@ -1,23 +1,47 @@
-# Hilal Ahmad
+<h1 align="center">Hilal Ahmad</h1>
 
-**DevOps Engineer at ERISP | AWS & Azure | Kubernetes, Terraform & CI/CD**
+<p align="center">
+  <strong>DevOps Engineer at ERISP</strong><br>
+  AWS &amp; Azure · Kubernetes · Terraform · CI/CD
+</p>
 
-Peshawar, Pakistan · [Email Hilal](mailto:hilalahmadsalarzi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hilalahmadsalarzi) · [Portfolio](https://hilalsalarzi.techodu.com)
+<p align="center">
+  📍 Peshawar, Pakistan · <a href="mailto:hilalahmadsalarzi@gmail.com">✉️ Email Hilal</a> ·
+  <a href="https://www.linkedin.com/in/hilalahmadsalarzi">💼 LinkedIn</a> ·
+  <a href="https://hilalsalarzi.techodu.com">🌐 Portfolio</a>
+</p>
 
-**6+ years in software engineering, including 4+ in DevOps and cloud infrastructure.** I build deployment pipelines and run production systems for government and enterprise clients, from provincial education platforms to multi-tenant ERP and AI inference.
+| **💻 6+ years** | **☁️ 4+ years** | **📈 99.9% uptime** |
+| :---: | :---: | :---: |
+| Software engineering | DevOps and cloud infrastructure | KP education platforms |
 
-## Production Highlights
+I build deployment pipelines and run production systems for government and enterprise clients, from provincial education platforms to multi-tenant ERP and AI inference.
 
-- **99.9% uptime for provincial education systems.** Led DevOps for KP’s Elementary & Secondary Education Foundation, using proactive monitoring and automated failover to keep HR, program, and school management systems available.
-- **On-demand ERP provisioning.** Automated the creation of isolated customer environments with Docker and Nginx, with centralized monitoring in Prometheus and Grafana.
-- **Production LLM and ML inference.** Built a containerized deployment pipeline with automated health checks, network segmentation, and GPU resource quotas.
+## 🚀 Production Highlights
 
-**Certifications** · Microsoft DevOps Engineer Expert · Azure Administrator Associate · AWS Solutions Architect – Associate · Azure AI Apps and Agents Developer Associate
+| Production system | What I delivered |
+| --- | --- |
+| **🏫 KP education platforms** | Led DevOps for the Elementary & Secondary Education Foundation’s HR, program, and school management systems. Sustained 99.9% uptime with proactive monitoring and automated failover. |
+| **📦 Multi-tenant ERP** | Automated on-demand provisioning of isolated customer environments using Docker and Nginx, with centralized Prometheus and Grafana monitoring. |
+| **🤖 LLM and ML inference** | Built a containerized deployment pipeline with health checks, network segmentation, and GPU resource quotas. |
 
-## Professional Experience
+## 🏅 Certifications
+
+| Microsoft | AWS |
+| --- | --- |
+| DevOps Engineer Expert<br>Azure Administrator Associate<br>Azure AI Apps and Agents Developer Associate | Solutions Architect – Associate |
+
+## 💼 Professional Experience
 
 ### DevOps Engineer · ERISP (Pvt) Ltd.
 *Aug 2025 – Present · Peshawar, Pakistan*
+
+```mermaid
+flowchart LR
+    CI["Build & test<br/>GitHub Actions / Jenkins"] --> QA["Quality gate<br/>SonarQube"]
+    QA --> Deploy["Release<br/>Docker / Kubernetes"]
+    Deploy --> Monitor["Observe<br/>Prometheus / Grafana / CloudWatch"]
+```
 
 - Build multi-stage CI/CD pipelines with GitHub Actions and Jenkins. Integrate SonarQube quality gates for static security analysis and code coverage before production release.
 - Operate Docker and Kubernetes workloads with health checks, resource limits, and autoscaling. Standardize AWS provisioning with Terraform and Ansible.
@@ -34,7 +58,7 @@ Peshawar, Pakistan · [Email Hilal](mailto:hilalahmadsalarzi@gmail.com) · [Link
 
 - Built client websites and custom CMS features with PHP, MySQL, and JavaScript. Integrated REST APIs and payment gateways, managed data migrations, and tuned web server performance.
 
-## Selected Projects
+## 🗂️ Selected Projects
 
 | Project | Contribution |
 | --- | --- |
@@ -42,17 +66,17 @@ Peshawar, Pakistan · [Email Hilal](mailto:hilalahmadsalarzi@gmail.com) · [Link
 | KP-TEVTA Enterprise ERP and PDA Water Billing ERP | Maintain containerized ERP environments and load balancing for KP-TEVTA. Operate billing infrastructure for the Peshawar Development Authority, including database performance, payment traffic, TLS, and telemetry. |
 | Corporate ERP deployments | Operate ERP infrastructure for PIEDMC, Qlinks, NETS International, Stanley Foods, and ERISP. Work spans deployment automation, traffic routing, backups, and database performance. |
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 | Area | Tools and technologies |
 | --- | --- |
-| Cloud & infrastructure | Azure, AWS (EC2, S3, IAM, Lambda, RDS, CloudWatch), Ubuntu, Nginx, SSL/TLS |
-| DevOps & infrastructure as code | Terraform, Ansible, Docker, Docker Compose, Kubernetes, GitHub Actions, Jenkins, SonarQube, Bash |
-| Observability | Prometheus, Grafana, CloudWatch, cAdvisor, Node Exporter |
-| Application development | PHP, Laravel, JavaScript, TypeScript, Node.js, Express, React, Python, FastAPI, REST APIs |
-| Databases | PostgreSQL, pgvector, MySQL, MongoDB, Redis |
-| AI & automation | LLM integration, retrieval-augmented generation (RAG), model serving, containerized inference, biometric and hardware protocol automation |
+| ☁️ Cloud & infrastructure | Azure, AWS (EC2, S3, IAM, Lambda, RDS, CloudWatch), Ubuntu, Nginx, SSL/TLS |
+| ⚙️ DevOps & infrastructure as code | Terraform, Ansible, Docker, Docker Compose, Kubernetes, GitHub Actions, Jenkins, SonarQube, Bash |
+| 📊 Observability | Prometheus, Grafana, CloudWatch, cAdvisor, Node Exporter |
+| 💻 Application development | PHP, Laravel, JavaScript, TypeScript, Node.js, Express, React, Python, FastAPI, REST APIs |
+| 🗄️ Databases | PostgreSQL, pgvector, MySQL, MongoDB, Redis |
+| 🤖 AI & automation | LLM integration, retrieval-augmented generation (RAG), model serving, containerized inference, biometric and hardware protocol automation |
 
-## Education
+## 🎓 Education
 
 **Bachelor of Science in Software Engineering** · Iqra National University, Peshawar · July 2024
