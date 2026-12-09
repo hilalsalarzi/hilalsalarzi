@@ -1,70 +1,58 @@
-# Hi, I'm Hilal Salarzi 👋
+# Hilal Ahmad
 
-**Associate DevOps Engineer @ ERISP**  
-I design, automate, and scale cloud infrastructure — turning manual workflows into reliable, production-grade pipelines.
+**DevOps Engineer at ERISP | AWS & Azure | Kubernetes, Terraform & CI/CD**
 
-📧 hilalahmadsalarzi@gmail.com
+Peshawar, Pakistan · [Email Hilal](mailto:hilalahmadsalarzi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hilalahmadsalarzi) · [Portfolio](https://hilalsalarzi.techodu.com)
 
----
+**6+ years in software engineering, including 4+ in DevOps and cloud infrastructure.** I build deployment pipelines and run production systems for government and enterprise clients, from provincial education platforms to multi-tenant ERP and AI inference.
 
-## 🏅 Certifications
+## Production Highlights
 
-| Badge | Certification |
-|-------|--------------|
-| ☁️ | **AWS Certified Solutions Architect – Associate** |
-| 🔷 | **Microsoft Certified: Azure Administrator Associate (AZ-104)** |
-| ⚙️ | **Microsoft Certified: DevOps Engineer Expert (AZ-400)** |
+- **99.9% uptime for provincial education systems.** Led DevOps for KP’s Elementary & Secondary Education Foundation, using proactive monitoring and automated failover to keep HR, program, and school management systems available.
+- **On-demand ERP provisioning.** Automated the creation of isolated customer environments with Docker and Nginx, with centralized monitoring in Prometheus and Grafana.
+- **Production LLM and ML inference.** Built a containerized deployment pipeline with automated health checks, network segmentation, and GPU resource quotas.
 
-> Certified across both AWS and Azure — able to architect and operate multi-cloud environments.
+**Certifications** · Microsoft DevOps Engineer Expert · Azure Administrator Associate · AWS Solutions Architect – Associate · Azure AI Apps and Agents Developer Associate
 
----
+## Professional Experience
 
-## 🧰 Core Skills
+### DevOps Engineer · ERISP (Pvt) Ltd.
+*Aug 2025 – Present · Peshawar, Pakistan*
 
-**CI/CD & Automation**
-`Jenkins` `GitHub Actions` `Ansible` `Terraform`
+- Build multi-stage CI/CD pipelines with GitHub Actions and Jenkins. Integrate SonarQube quality gates for static security analysis and code coverage before production release.
+- Operate Docker and Kubernetes workloads with health checks, resource limits, and autoscaling. Standardize AWS provisioning with Terraform and Ansible.
+- Monitor container metrics, API latency, and node health with Prometheus, Grafana, and CloudWatch. Package and deploy AI/ML and LLM models in Docker for production inference.
 
-**Containers & Orchestration**
-`Docker` `Kubernetes`
+### DevOps & Full Stack Engineer · OnicByte (Pvt) Ltd.
+*Jul 2023 – Jul 2025 · Peshawar, Pakistan*
 
-**Cloud**
-`AWS` — EC2, S3, IAM, VPC, CloudWatch  
-`Azure` — VMs, Azure DevOps, AKS, Monitor
+- Managed Linux staging and production servers, configured Nginx reverse proxies, automated Let's Encrypt certificate renewals, and standardized development environments with Docker Compose.
+- Built Laravel and MySQL backends for ERP, POS, and inventory systems, and developed MERN applications. Mentored junior engineers and interns through code reviews, Git workflows, and deployment practices.
 
-**Monitoring & Observability**
-`Prometheus` `Grafana`
+### Web Developer · Mindgigs
+*Jun 2020 – Jun 2023 · Peshawar, Pakistan*
 
-**Languages & Scripting**
-`Python` `Bash` `PHP` `Laravel` `MySQL`
+- Built client websites and custom CMS features with PHP, MySQL, and JavaScript. Integrated REST APIs and payment gateways, managed data migrations, and tuned web server performance.
 
-**Version Control & OS**
-`Git` `GitHub` `Ubuntu`
+## Selected Projects
 
----
+| Project | Contribution |
+| --- | --- |
+| KP Rural Economic Transformation Project (KPRETP) | Manage cloud infrastructure, CI/CD, automated database backups, disaster recovery, and Linux hardening for the project’s management information system. |
+| KP-TEVTA Enterprise ERP and PDA Water Billing ERP | Maintain containerized ERP environments and load balancing for KP-TEVTA. Operate billing infrastructure for the Peshawar Development Authority, including database performance, payment traffic, TLS, and telemetry. |
+| Corporate ERP deployments | Operate ERP infrastructure for PIEDMC, Qlinks, NETS International, Stanley Foods, and ERISP. Work spans deployment automation, traffic routing, backups, and database performance. |
 
-## 💼 What I Do at ERISP
+## Technical Skills
 
-- Maintain and improve CI/CD pipelines, reducing deployment time and manual effort
-- Manage containerized workloads on Docker & Kubernetes in cloud environments
-- Provision and manage AWS & Azure infrastructure using Terraform and Ansible
-- Monitor system health and set up alerting with Prometheus + Grafana
-- Write Python and Bash scripts to automate repetitive ops tasks
-- Collaborate with development teams to ship reliable, scalable applications
+| Area | Tools and technologies |
+| --- | --- |
+| Cloud & infrastructure | Azure, AWS (EC2, S3, IAM, Lambda, RDS, CloudWatch), Ubuntu, Nginx, SSL/TLS |
+| DevOps & infrastructure as code | Terraform, Ansible, Docker, Docker Compose, Kubernetes, GitHub Actions, Jenkins, SonarQube, Bash |
+| Observability | Prometheus, Grafana, CloudWatch, cAdvisor, Node Exporter |
+| Application development | PHP, Laravel, JavaScript, TypeScript, Node.js, Express, React, Python, FastAPI, REST APIs |
+| Databases | PostgreSQL, pgvector, MySQL, MongoDB, Redis |
+| AI & automation | LLM integration, retrieval-augmented generation (RAG), model serving, containerized inference, biometric and hardware protocol automation |
 
----
+## Education
 
-## 📌 What I'm Working On
-
-- Deepening expertise in Kubernetes and cloud-native patterns
-- Automating infrastructure as code workflows end-to-end
-- Expanding Python scripting for DevOps tooling and automation
-- Building internal tools with PHP/Laravel to streamline ops tasks
-
----
-
-## 📫 Let's Connect
-
-📧 hilalahmadsalarzi@gmail.com  
-Open to collaborating on DevOps projects, open-source tooling, and cloud infrastructure work.
-
-> *"Automate everything that can be automated. Monitor everything else."*
+**Bachelor of Science in Software Engineering** · Iqra National University, Peshawar · July 2024
